@@ -9,10 +9,6 @@ Alvo decidido pelo Nei em 27/11/2026: em vez de reforçar a biografia, contar a 
 | 1 | Baguete | Sisnema e Microsoft promovem novo RoadShow | 05/09/2005 | nota (tom de divulgação) | "ciclo de palestras gratuitas voltadas à difusão do conhecimento para a população em geral"; 1ª etapa (1º sem. 2005): "Santa Cruz do Sul, Santa Maria, Sant'Ana do Livramento e Porto Alegre"; 2ª etapa a partir de Caxias do Sul, depois "Pelotas, Rio Grande, Santiago, Novo Hamburgo, Passo Fundo, Santo Ângelo e Três de Maio". Fala: Jones Maldaner (presidente). | https://www.baguete.com.br/noticias/geral/05/09/2005/sisnema-e-microsoft-promovem-novo-roadshow |
 | 2 | Baguete | Sisnema parte para o interior | 03/07/2009 | notícia | "levar a outras cidades gaúchas e catarinenses os mais de 200 módulos de cursos"; "parcerias com instituições e empresas de tecnologia regionais"; demanda levantada em eventos "como o Jornada Tecnológica, em que profissionais da companhia visitam diversas cidades". | https://www.baguete.com.br/noticias/software/03/07/2009/sisnema-parte-para-o-interior |
 
-## Anotação do Nei (27/11/2026), ainda sem fonte
-
-"Os Academics e roadshows foram milhares, dos anos 90 a 2010, por todo o estado do RS." Precisa de pesquisa profunda (hemeroteca de jornais gaúchos, arquivos das escolas e associações). Fica para depois: o Nei está sem tempo agora.
-
 ## Achados no Internet Archive (sisnema.com.br), 27/11/2026
 
 Fonte própria da empresa: serve para fatos simples e para achar pistas de fontes independentes. Não prova notoriedade.
@@ -105,17 +101,16 @@ O que o Internet Archive comprova (lido em 27/11/2026):
 
 Onde buscar os originais: Baguete e BR Linux estão online (tentar pelo título); ZH, O Sul, JC, Gazeta do Sul e A Platéia de 2004–2006 só em hemeroteca ou acervo digital do jornal.
 
-## Google Fotos do Nei (27/11/2026)
-
-- **Recorte de jornal "Eventos da Sisnema reúnem 10 mil"** (foto FB_IMG_1641125629047.jpg, 720×540, no Google Fotos do Nei). Diz que a SISNEMA "encerra o ano de 2012 com mais de 10 mil participantes em seus eventos gratuitos", que o RoadShow foi a Panambi, Carazinho, Santa Maria e Santana do Livramento, e cita Jones Maldaner como presidente. **Falta: nome do jornal, data e página** (a foto não mostra o cabeçalho). Achando, é fonte independente para a Wikipédia. Cópia: `~/projetos/output/carrossel-inema/2026-11-27-nossa-historia/fotos/recorte-jornal-2012.png`.
-- **Palestra da SISNEMA para estudantes, 18/03/2011** (IMG_9619 e IMG_9620, Canon EOS 50D): auditório lotado, slide "A SISNEMA" no telão. Local não marcado na foto. Usadas no carrossel do inema.tds.
-
 ## A conferir
 
 - Página de tag do Baguete (https://www.baguete.com.br/category/tags/Sisnema): a busca citou roadshows em Panambi e Três de Maio (palestras de Giani Maldaner), em Vacaria, Passo Fundo e Cachoeira do Sul (cloud, IPv6) e uma Jornada Tecnológica no IFSul de Pelotas. As datas ainda não foram confirmadas porque a página não abriu pelo script.
 - Notas relacionadas no rodapé da matéria 1: "RoadShow Sisnema em Porto Alegre", "RoadShow Sisnema no interior do RS".
 - Matéria do jornal O Sul sobre a evolução da SISNEMA (citada no site da empresa, que é fonte própria). Achar o original no O Sul.
 - Programa acadêmico (escolas, universidades, associações comerciais, anos 90): nenhuma notícia achada ainda. Falta o nome exato do programa, os anos e as instituições.
+
+## Notas pessoais
+
+Anotações do Nei, fotos do acervo pessoal e discussões ficam no projeto privado `inematds/nossa-historia` (`dossie/`).
 
 ## Limite
 
