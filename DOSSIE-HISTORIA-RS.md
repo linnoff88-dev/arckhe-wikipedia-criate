@@ -63,12 +63,12 @@ Fonte própria da empresa: serve para fatos simples e para achar pistas de fonte
 
 | Página | Data | O que diz (literal) |
 |---|---|---|
-| [Jornal do Comércio, coluna Tecnologia da Informação: "Gestão focada no comportamento"](https://www.jornaldocomercio.com/colunas/tecnologia-da-informacao/2011/08/953862-o-verbo-e-fazer.html) (lida em 28/11/2026; o endereço ainda diz "o-verbo-e-fazer", mas o título mudou na reimportação do site em 16/02/2023; texto atrás do paywall, mas vem inteiro no HTML) | 01/08/2011 | "Três perguntas e respostas para Nei Maldaner, diretor de estratégia da Sisnema Informática." Entrevista sobre gestão de pessoas focada no comportamento (gerações Y e Z, talento pela vivência). Foto do Nei na frente do painel SISNEMA, crédito "BAGUETE/DIVULGAÇÃO/JC" ([imagem](https://d.jornaldocomercio.com/_arquivos/69054_CIA_21798.jpg); cópia local `~/projetos/output/wikipedia-criate/fontes/jc-2011-08-01-gestao-comportamento.jpg`, com o HTML ao lado). Sem cópia no Internet Archive: vale pedir um "Save Page Now". |
+| [Jornal do Comércio, coluna Tecnologia da Informação: "Gestão focada no comportamento"](https://www.jornaldocomercio.com/colunas/tecnologia-da-informacao/2011/08/953862-o-verbo-e-fazer.html) (lida em 28/11/2026; o endereço ainda diz "o-verbo-e-fazer", mas o título mudou na reimportação do site em 16/02/2023; texto atrás do paywall, mas vem inteiro no HTML) | 01/08/2011 | "Três perguntas e respostas para Nei Maldaner, diretor de estratégia da Sisnema Informática." Entrevista sobre gestão de pessoas focada no comportamento (gerações Y e Z, talento pela vivência). Foto do Nei na frente do painel SISNEMA, crédito "BAGUETE/DIVULGAÇÃO/JC" ([imagem](https://d.jornaldocomercio.com/_arquivos/69054_CIA_21798.jpg); cópia local `~/projetos/output/arckhe-wikipedia-criate/fontes/jc-2011-08-01-gestao-comportamento.jpg`, com o HTML ao lado). Sem cópia no Internet Archive: vale pedir um "Save Page Now". |
 | [idmat014086](https://web.archive.org/web/20060515061602/http://sisnema.com.br/Materias/idmat014086.htm) Jornal do Comércio / Informática | 23/06/2004 | "Road Show Tecnológico com a palestra 'Construindo um Ambiente Seguro em Redes Microsoft'. O evento é gratuito e será ministrado pelos diretores da SISNEMA, Nei Maldaner e Giani Maldaner." (Caxias do Sul) |
 
 A lista "Veja também" dessa página mostra o Road Show **só em 2004**: Crissiumal (ZH 12/05 e jornal Colonial 11/05), Passo Fundo/UPF, Pelotas, Santa Rosa, Cruz Alta, Caxias, Novo Hamburgo, Santa Maria, Livramento, Bagé, Três de Maio (jornal Semanal, Setrem), Carazinho, Palmeira das Missões, Porto Alegre e Gravataí. Há notas na ZH (11/06, 20/05, 14/09, 16/09, 21/09, 20/10, 11/11), no JC (10/05, 14/09, 09/11), no Baguete (10/11, 12/11), no Sinepe/RS (21 e 23/06) e no jornal Colonial (22/09/2004: "Centro de treinamento gaúcho é único a integrar Conselho da Microsoft"). Em 2005 o ciclo seguiu por Livramento, Santa Cruz, Bagé, Santo Ângelo, Pelotas (CEFET) e Caxias.
 
-**O Nei diz (27/11/2026), ainda sem fonte com o nome dele:** ele liderou pessoalmente a rede do Sicredi e criou o portal INEMA, e participou de tudo como diretor (de Tecnologia e depois de Estratégia). O "Os irmãos TI" atribui o projeto do Sicredi à empresa; falta uma fonte que ligue o Nei ao projeto.
+**O Nei diz (27/11/2026), ainda sem fonte com o nome dele:** ele liderou pessoalmente a rede do Sicredi e criou o portal ARCKHÉ AI, e participou de tudo como diretor (de Tecnologia e depois de Estratégia). O "Os irmãos TI" atribui o projeto do Sicredi à empresa; falta uma fonte que ligue o Nei ao projeto.
 
 ### Nei como instrutor: Formação Gerência de TI (seção Profissões, 2005–2007)
 
@@ -86,18 +86,18 @@ Fonte própria da empresa, mas é a parte que fala do Nei pelo nome.
 - Imprensa do evento "Gestão Completa de TI e Pessoas" (nov/2005): idmat015977 ZH Digital, 015984/016015/016027 ZH, 016055 JC, 016001 Baguete "Curso gratuito foca gestão de TI e pessoas"; matérias do evento: 015924, 016134.
 - Alunos de Gerência de TI: 015963 Milena, 015994 Eloir, 015997 Filipe, 016004 Gustavo, 016007 Felipe, 016008 Maurocy, 016018 Oraci, 016434 Juliana, 017140 Daniel, 017142 Guto, 016320 Rafaela (SSCPCO). Depois de 2007: Otávio, Maíra, Frederico, Rodrigo.
 
-### Portal INEMA (inema.com.br), 2000–2020
+### Portal ARCKHÉ AI (arckhe.com.br), 2000–2020
 
-O que o Nei contou em 27/11/2026, ainda sem fonte: ele criou o portal para as pessoas publicarem fotos e aventuras; foram milhões de fotos e cerca de 160 mil matérias; hoje o acervo está no inemaaventuras. Ele fotografava nos fins de semana e usava o portal como laboratório de foto digital, edição, geração de páginas, segurança de sistemas e escala com poucos recursos (proxy reverso etc.).
+O que o Nei contou em 27/11/2026, ainda sem fonte: ele criou o portal para as pessoas publicarem fotos e aventuras; foram milhões de fotos e cerca de 160 mil matérias; hoje o acervo está no arckheaventuras. Ele fotografava nos fins de semana e usava o portal como laboratório de foto digital, edição, geração de páginas, segurança de sistemas e escala com poucos recursos (proxy reverso etc.).
 
 O que o Internet Archive comprova (lido em 27/11/2026):
 - Capturas de 18/08/2000 até 2020, uma ou mais por ano.
-- [2003](https://web.archive.org/web/2003/http://www.inema.com.br/): "INEMA - Seu Site de Aventuras", com seções de aéreo, aquáticos, bikes, cavalos, corrida de aventura, montanha, motos, surf.
-- [2006](https://web.archive.org/web/2006/http://www.inema.com.br/): menu com "Upload", "Arquivos GPS", "Login" e cerca de 40 categorias; contagem por estado (RS 4475, SP 1287, SC 963…; a página não diz se são usuários ou matérias).
-- [2008](https://web.archive.org/web/2008/http://www.inema.com.br/): "Para divulgar sua aventura, viagem ou evento, basta cadastrar o texto e as fotos direto no nosso portal"; páginas pessoais, comunidades e eventos numerados (ids passam de 10.000).
-- [2010](https://web.archive.org/web/2010/http://www.inema.com.br/) e [2014](https://web.archive.org/web/2014/http://www.inema.com.br/): "Comunidades", "Mapas Online", "Enviando Fotos".
-- Fonte de imprensa que já está no rascunho: Baguete, 30/08/2006, "Maldaner fotografa Mundial de JetSki em Bali" (para o INEMA).
-- **Falta:** fonte para o tamanho do acervo (milhões de fotos, 160 mil matérias) e para o uso como laboratório. Procurar matérias sobre o INEMA na imprensa (Baguete, ZH, revistas de aventura e motociclismo) e uma página "Quem Somos" ou de números no próprio portal.
+- [2003](https://web.archive.org/web/2003/http://www.arckhe.com.br/): "ARCKHÉ AI - Seu Site de Aventuras", com seções de aéreo, aquáticos, bikes, cavalos, corrida de aventura, montanha, motos, surf.
+- [2006](https://web.archive.org/web/2006/http://www.arckhe.com.br/): menu com "Upload", "Arquivos GPS", "Login" e cerca de 40 categorias; contagem por estado (RS 4475, SP 1287, SC 963…; a página não diz se são usuários ou matérias).
+- [2008](https://web.archive.org/web/2008/http://www.arckhe.com.br/): "Para divulgar sua aventura, viagem ou evento, basta cadastrar o texto e as fotos direto no nosso portal"; páginas pessoais, comunidades e eventos numerados (ids passam de 10.000).
+- [2010](https://web.archive.org/web/2010/http://www.arckhe.com.br/) e [2014](https://web.archive.org/web/2014/http://www.arckhe.com.br/): "Comunidades", "Mapas Online", "Enviando Fotos".
+- Fonte de imprensa que já está no rascunho: Baguete, 30/08/2006, "Maldaner fotografa Mundial de JetSki em Bali" (para o ARCKHÉ AI).
+- **Falta:** fonte para o tamanho do acervo (milhões de fotos, 160 mil matérias) e para o uso como laboratório. Procurar matérias sobre o ARCKHÉ AI na imprensa (Baguete, ZH, revistas de aventura e motociclismo) e uma página "Quem Somos" ou de números no próprio portal.
 
 Onde buscar os originais: Baguete e BR Linux estão online (tentar pelo título); ZH, O Sul, JC, Gazeta do Sul e A Platéia de 2004–2006 só em hemeroteca ou acervo digital do jornal.
 
@@ -110,7 +110,7 @@ Onde buscar os originais: Baguete e BR Linux estão online (tentar pelo título)
 
 ## Notas pessoais
 
-Anotações do Nei, fotos do acervo pessoal e discussões ficam no projeto privado `inematds/nossa-historia` (`dossie/`).
+Anotações do Nei, fotos do acervo pessoal e discussões ficam no projeto privado `linnoff88-dev/nossa-historia` (`dossie/`).
 
 ## Limite
 

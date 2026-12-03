@@ -2,9 +2,9 @@
 
 Kit e guia para colocar uma pessoa ou empresa no Wikidata e na Wikipédia do jeito certo (fontes, conflito de interesse declarado, revisão da comunidade). Caso real em CASO-REAL.md.
 
-- Conta GitHub: **inematds** (autor `inematds <inematds@gmail.com>`).
+- Conta GitHub: **linnoff88-dev** (autor `linnoff88-dev <linnoff88-dev@gmail.com>`).
 - Guia em `guia/` (PT) + `guia/en/` + `guia/es/`; README nos 3 idiomas.
-- **Público × privado (Nei, 30/11/2026):** este repo é PÚBLICO. Aqui só o kit, o caso real e fatos com fonte pública. Coisas pessoais (anotações do Nei, fotos do acervo, Google Fotos) e discussões (handoffs, críticas, decisões de conversa) vão para o privado `~/projetos/nossa-historia` (inematds/nossa-historia). `handoffs/` está no .gitignore daqui; grave o handoff deste assunto com `--raiz ~/projetos/nossa-historia`.
+- **Público × privado (Nei, 30/11/2026):** este repo é PÚBLICO. Aqui só o kit, o caso real e fatos com fonte pública. Coisas pessoais (anotações do Nei, fotos do acervo, Google Fotos) e discussões (handoffs, críticas, decisões de conversa) vão para o privado `~/projetos/nossa-historia` (linnoff88-dev/nossa-historia). `handoffs/` está no .gitignore daqui; grave o handoff deste assunto com `--raiz ~/projetos/nossa-historia`.
 - Nunca: editar Wikipédia/Wikidata pela API ou QuickStatements sem autorização; digitar senha; resolver CAPTCHA; publicar artigo direto sem rascunho e revisão.
 
 ## Self-learning

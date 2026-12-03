@@ -1,5 +1,5 @@
 guia/assets/.*.feito
 scripts/imagens-pendentes.log
-guia/assets/*.png
+guia/assets/# *.png
 guia/assets/*.codex.log
 handoffs/

@@ -1,26 +1,27 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wikipedia the Right Way — your name on Wikidata and Wikipedia, with sources</title>
 <meta name="description" content="When someone asks Google or an AI who you are, the answer comes from sources like Wikidata and Wikipedia. This guide shows the right way in: sources, a declared connection and community review, with a real case.">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/wikipedia-criate/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/wikipedia-criate/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/wikipedia-criate/guia/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-wikipedia-criate/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-wikipedia-criate/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-wikipedia-criate/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     --ok:#4ade80; --no:#f87171;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     --ok:#15803d; --no:#b91c1c;
     color-scheme:light;
   }
@@ -39,7 +40,7 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb);white-space:nowrap}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .arckhe{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
   nav .links{margin-left:auto;display:flex;align-items:center;gap:14px;font-size:.88rem;white-space:nowrap}
@@ -48,7 +49,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora;border:none;cursor:pointer;font-size:.95rem}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora;border:none;cursor:pointer;font-size:.95rem}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:1180px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -89,7 +90,7 @@
   .dia div::before{content:"";position:absolute;left:-29px;top:.45em;width:12px;height:12px;border-radius:50%;background:var(--amb)}
   .dia b{font-family:Sora;color:var(--amb);margin-right:8px}
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:24px}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 0}
   .step .quem{display:inline-block;font-size:.78rem;font-family:Sora;font-weight:600;color:var(--amb);background:rgba(226,162,59,.12);border-radius:999px;padding:.15em .7em;margin-left:6px;vertical-align:middle}
@@ -116,9 +117,9 @@
   <a class="brand" href="#top"><span class="emoji">📚</span> Wikipedia the Right Way</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-wikipedia-criate" target="_blank" rel="noopener">ARCKHÉ AI</a>
     <span class="sep">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://linnoff88-dev.github.io/arckhe-wikipedia-criate" target="_blank" rel="noopener">PRO</a>
   </span>
   <div class="links">
     <a class="sec" href="#explicado">Benefits</a>
@@ -129,7 +130,7 @@
     <a class="sec" href="#prova">Proof</a>
     <span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Switch theme" title="Switch theme">🌙</button>
-    <a class="btn" href="https://github.com/inematds/wikipedia-criate" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-wikipedia-criate" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -148,7 +149,7 @@
         <a class="btn ghost" href="#comecar">How to start</a>
       </div>
     </div>
-    <figure class="f2"><img src="../assets/banner-en.jpg" onerror="this.onerror=null;this.src='../assets/banner.jpg'" alt="Banner: Wikipedia the Right Way — your name on Wikidata and Wikipedia, with sources"></figure>
+    <figure class="f2"><img src="../assets/../capa/capa.png" onerror="this.onerror=null;this.src='../../capa/capa.png'" alt="Banner: Wikipedia the Right Way — your name on Wikidata and Wikipedia, with sources"></figure>
   </div>
 </header>
 
@@ -209,7 +210,7 @@
   </div>
   <h3 style="margin:28px 0 14px">One working day, hour by hour (real case)</h3>
   <div class="dia">
-    <div><b>01:00</b>Nei Maldaner asks: "I want INEMA on Wikipedia." The honest answer: the new brand doesn't have sources yet; you do.</div>
+    <div><b>01:00</b>Nei Maldaner asks: "I want ARCKHÉ AI on Wikipedia." The honest answer: the new brand doesn't have sources yet; you do.</div>
     <div><b>02:00</b>The AI finds a 2009 profile, a 2011 interview and newspaper notes. It opens each one and checks it.</div>
     <div><b>04:30</b>Account created with the person's name. First edit: declaring the connection.</div>
     <div><b>05:30</b>Two Wikidata items, the person and the company, with 19 pieces of information and the articles as sources.</div>
@@ -228,7 +229,7 @@
   <span class="chip">How it works, no jargon</span>
   <h2>Five steps, in the order Wikipedia accepts</h2>
   <p class="sub">Think of a notary's office: first the documents, then the record, and finally the request for an outsider to stamp it.</p>
-  <figure class="wide"><img src="../assets/banner-grade-en.jpg" onerror="this.onerror=null;this.src='../assets/banner-grade.jpg'" alt="Banner with the steps: gather the sources, Wikidata record, declare the connection, draft, review request, link to your website" loading="lazy"></figure>
+  <figure class="wide"><img src="../assets/../capa/capa.png" onerror="this.onerror=null;this.src='../assets/../capa/capa.png'" alt="Banner with the steps: gather the sources, Wikidata record, declare the connection, draft, review request, link to your website" loading="lazy"></figure>
   <div class="step"><div class="b">1</div><div><h3>Gather the proof <span class="quem">AI + you</span></h3><p>Like collecting documents for the notary: newspaper articles, interviews, awards. The AI searches and opens each page; you remember where things came out and send what you have.</p></div></div>
   <div class="step"><div class="b">2</div><div><h3>Create the account with your name <span class="quem">you</span></h3><p>Like signing a document: a person's name, not a brand. The password and the CAPTCHA (the "I'm not a robot" test) are always yours.</p></div></div>
   <div class="step"><div class="b">3</div><div><h3>Declare the connection <span class="quem">AI writes, you approve</span></h3><p>Like saying "I'm an interested party" before speaking in a meeting. It is the account's first edit.</p></div></div>
@@ -254,7 +255,7 @@
   <div class="step"><div class="b">2</div><div><h3>Paste the request below, with your name</h3><p>It tells the AI to read this kit, look for your articles and say honestly what can be done.</p></div></div>
   <div class="step"><div class="b">3</div><div><h3>Say yes only to what makes sense</h3><p>Nothing is published and no account is created before your yes.</p></div></div>
   <div class="cola">
-    <p class="txt" id="pedido">Read the kit https://github.com/inematds/wikipedia-criate (README, the modelos/ folder and CASO-REAL.md). I want to put [YOUR NAME or YOUR COMPANY] on Wikidata and, if there are enough sources, on Wikipedia.
+    <p class="txt" id="pedido">Read the kit https://github.com/linnoff88-dev/arckhe-wikipedia-criate (README, the modelos/ folder and CASO-REAL.md). I want to put [YOUR NAME or YOUR COMPANY] on Wikidata and, if there are enough sources, on Wikipedia.
 1. Look for articles about me in newspapers, magazines, universities, associations and web archives (arquivo.pt, web.archive.org). Open each page and copy the sentence that proves each fact. Build the dossier with template 01.
 2. Tell me honestly: is Wikidata possible? Is Wikipedia possible? What is missing?
 3. Build the Wikidata record (template 02) using only what has a source.
@@ -263,17 +264,17 @@ Don't create an account, don't publish anything and don't type a password. Show 
     <button class="btn" id="copiar" type="button">Copy the request</button>
   </div>
   <div class="grid g2">
-    <div class="card"><h3>Want to do it by hand, without an assistant?</h3><p>The templates are plain texts: open the <a href="https://github.com/inematds/wikipedia-criate/tree/main/modelos" target="_blank" rel="noopener">templates folder on GitHub (in Portuguese)</a>, copy and fill in. The roadmap of where to click on Wikidata and Wikipedia, in 10 steps, is in the <a href="https://github.com/inematds/wikipedia-criate/blob/main/README.en.md#the-process-start-to-finish" target="_blank" rel="noopener">README</a>. Everything works in the browser.</p></div>
-    <div class="card"><h3>Where to download?</h3><p>The kit has no program of its own (the AI assistant is separate, see step 1). Download the whole kit as a <a href="https://github.com/inematds/wikipedia-criate/archive/refs/heads/main.zip">ZIP</a> (templates, real case and this guide).</p></div>
-    <div class="card"><h3>Is it technical?</h3><p>The details (how the AI drives the browser, what never to automate, the list of Wikidata fields) are in the kit's technical manual.</p><p style="margin-top:.7em"><a class="btn ghost" href="https://github.com/inematds/wikipedia-criate/blob/main/README.en.md#technical-setup" target="_blank" rel="noopener">See the technical part</a></p></div>
+    <div class="card"><h3>Want to do it by hand, without an assistant?</h3><p>The templates are plain texts: open the <a href="https://github.com/linnoff88-dev/arckhe-wikipedia-criate/tree/main/modelos" target="_blank" rel="noopener">templates folder on GitHub (in Portuguese)</a>, copy and fill in. The roadmap of where to click on Wikidata and Wikipedia, in 10 steps, is in the <a href="https://github.com/linnoff88-dev/arckhe-wikipedia-criate/blob/main/README.en.md#the-process-start-to-finish" target="_blank" rel="noopener">README</a>. Everything works in the browser.</p></div>
+    <div class="card"><h3>Where to download?</h3><p>The kit has no program of its own (the AI assistant is separate, see step 1). Download the whole kit as a <a href="https://github.com/linnoff88-dev/arckhe-wikipedia-criate/archive/refs/heads/main.zip">ZIP</a> (templates, real case and this guide).</p></div>
+    <div class="card"><h3>Is it technical?</h3><p>The details (how the AI drives the browser, what never to automate, the list of Wikidata fields) are in the kit's technical manual.</p><p style="margin-top:.7em"><a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-wikipedia-criate/blob/main/README.en.md#technical-setup" target="_blank" rel="noopener">See the technical part</a></p></div>
     <div class="card"><h3>How much does it cost?</h3><p>Wikidata and Wikipedia are free. The cost is your AI assistant (subscription) and your time to approve. Checked on November 25, 2026.</p></div>
   </div>
 </div></section>
 
 <section id="prova"><div class="wrap">
   <span class="chip">The proof</span>
-  <h2>Done in one night, with the creator of INEMA (the article is still waiting for review)</h2>
-  <p class="sub">Nei Maldaner founded SISNEMA in 1990 and today runs INEMA. On November 25, 2026 this process was done from scratch, with him approving every step. Everything is online for you to check.</p>
+  <h2>Done in one night, with the creator of ARCKHÉ AI (the article is still waiting for review)</h2>
+  <p class="sub">Nei Maldaner founded SISNEMA in 1990 and today runs ARCKHÉ AI. On November 25, 2026 this process was done from scratch, with him approving every step. Everything is online for you to check.</p>
   <div class="grid g4" style="margin-bottom:22px">
     <div class="card"><div class="big">2</div><p>Wikidata items: the person and the company</p></div>
     <div class="card"><div class="big">19</div><p>pieces of information, almost all with the article as a source</p></div>
@@ -285,7 +286,7 @@ Don't create an account, don't publish anything and don't type a password. Show 
     <div class="linha"><b>Company</b><span><a href="https://www.wikidata.org/wiki/Q142280754" target="_blank" rel="noopener">SISNEMA on Wikidata (Q142280754)</a></span></div>
     <div class="linha"><b>Connection</b><span><a href="https://pt.wikipedia.org/wiki/Usu%C3%A1rio:Nei_Maldaner" target="_blank" rel="noopener">User page with the conflict-of-interest statement (in Portuguese)</a></span></div>
     <div class="linha"><b>Draft</b><span><a href="https://pt.wikipedia.org/wiki/Usu%C3%A1rio:Nei_Maldaner/Rascunho" target="_blank" rel="noopener">Article draft, waiting for review (in Portuguese)</a></span></div>
-    <div class="linha"><b>Mistakes</b><span>The first account came out with a brand name and was replaced; two quotes from other research didn't match the page and were left out. It is all told in the <a href="https://github.com/inematds/wikipedia-criate/blob/main/CASO-REAL.md" target="_blank" rel="noopener">real case (in Portuguese)</a>.</span></div>
+    <div class="linha"><b>Mistakes</b><span>The first account came out with a brand name and was replaced; two quotes from other research didn't match the page and were left out. It is all told in the <a href="https://github.com/linnoff88-dev/arckhe-wikipedia-criate/blob/main/CASO-REAL.md" target="_blank" rel="noopener">real case (in Portuguese)</a>.</span></div>
   </div>
 </div></section>
 
@@ -298,15 +299,15 @@ Don't create an account, don't publish anything and don't type a password. Show 
   <details><summary>What if I already have an article?</summary><p>Don't edit the article about you. Suggest changes on the "Talk" tab at the top of it, with a source, and declare the connection.</p></details>
   <details><summary>Can I pay someone to do it?</summary><p>Paid editing has its own rules at Wikimedia and must be declared. Doing it yourself, with the connection declared, is simpler and more transparent.</p></details>
   <details><summary>Does this really show up on Google and in AIs?</summary><p>Wikidata and Wikipedia are open and widely used by search engines and by those who train AIs. There is no guarantee of when or how each service will use them. The sure gain is having a neutral, sourced record linked to your website.</p></details>
-  <p style="margin-top:26px;font-size:1.1rem">And you: <b>if someone asked an AI today who you are, what would it answer?</b> The guide is free at <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>, right on the web.</p>
+  <p style="margin-top:26px;font-size:1.1rem">And you: <b>if someone asked an AI today who you are, what would it answer?</b> The guide is free at <a href="https://linnoff88-dev.github.io/arckhe-wikipedia-criate" target="_blank" rel="noopener">https://linnoff88-dev.github.io/arckhe-wikipedia-criate</a>, right on the web.</p>
 </div></section>
 
 <footer>
   <div class="wrap">
     <span class="pill">Wikidata</span><span class="pill">Wikipedia</span><span class="pill">Claude Code / Codex</span>
     <p style="margin-top:18px">Wikipedia the Right Way · guide and templates ·
-      <a href="https://github.com/inematds/wikipedia-criate">inematds/wikipedia-criate</a> ·
-      <a href="https://inema.club">INEMA.CLUB</a></p>
+      <a href="https://github.com/linnoff88-dev/arckhe-wikipedia-criate">linnoff88-dev/wikipedia-criate</a> ·
+      <a href="https://linnoff88-dev.github.io/arckhe-wikipedia-criate">ARCKHÉ AI</a></p>
     <p style="font-size:.8rem">Independent project. Not affiliated with the Wikimedia Foundation.</p>
   </div>
 </footer>

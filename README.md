@@ -1,6 +1,6 @@
 # 📚 Wikipédia do jeito certo
 
-[![Wikipédia do jeito certo](guia/assets/banner.jpg)](https://inematds.github.io/wikipedia-criate/guia/)
+[![Wikipédia do jeito certo](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-wikipedia-criate/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ Este é um guia, com modelos prontos, para colocar você ou a sua empresa no **W
 
 ## 📖 Guia
 
-**https://inematds.github.io/wikipedia-criate/guia/** (também em [inglês](https://inematds.github.io/wikipedia-criate/guia/en/) e [espanhol](https://inematds.github.io/wikipedia-criate/guia/es/))
+**https://linnoff88-dev.github.io/arckhe-wikipedia-criate/guia/** (também em [inglês](https://linnoff88-dev.github.io/arckhe-wikipedia-criate/guia/en/) e [espanhol](https://linnoff88-dev.github.io/arckhe-wikipedia-criate/guia/es/))
 
 ## Por que isso importa para você e para o seu negócio
 
@@ -22,7 +22,7 @@ Este é um guia, com modelos prontos, para colocar você ou a sua empresa no **W
 ## Comece colando isto na sua IA (Claude Code ou Codex)
 
 ```
-Leia o kit https://github.com/inematds/wikipedia-criate (README, pasta modelos/ e CASO-REAL.md). Quero colocar [SEU NOME ou SUA EMPRESA] no Wikidata e, se tiver fontes suficientes, na Wikipédia em português.
+Leia o kit https://github.com/linnoff88-dev/arckhe-wikipedia-criate (README, pasta modelos/ e CASO-REAL.md). Quero colocar [SEU NOME ou SUA EMPRESA] no Wikidata e, se tiver fontes suficientes, na Wikipédia em português.
 1. Procure matérias sobre mim em jornais, revistas, faculdades, associações e arquivos da web (arquivo.pt, web.archive.org). Abra cada página e copie a frase que comprova cada fato. Monte o dossiê com o modelo 01.
 2. Diga com franqueza: dá para o Wikidata? Dá para a Wikipédia? O que falta?
 3. Monte a ficha do Wikidata (modelo 02) só com o que tem fonte.
@@ -97,4 +97,4 @@ Não há programa para instalar. É um kit de textos e um guia em HTML estático
 
 ---
 
-Projeto independente, sem ligação com a Wikimedia Foundation. Feito por [INEMA.CLUB](https://inema.club).
+Projeto independente, sem ligação com a Wikimedia Foundation. Feito por [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-wikipedia-criate).

@@ -1,6 +1,6 @@
 # 📚 Wikipedia como debe ser
 
-[![Wikipedia como debe ser](guia/assets/banner-es.jpg)](https://inematds.github.io/wikipedia-criate/guia/es/)
+[![Wikipedia como debe ser](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-wikipedia-criate/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ Esta es una guía, con modelos listos para usar, para poner a usted o a su empre
 
 ## 📖 Guía
 
-**https://inematds.github.io/wikipedia-criate/guia/es/** (también en [portugués](https://inematds.github.io/wikipedia-criate/guia/) e [inglés](https://inematds.github.io/wikipedia-criate/guia/en/))
+**https://linnoff88-dev.github.io/arckhe-wikipedia-criate/guia/es/** (también en [portugués](https://linnoff88-dev.github.io/arckhe-wikipedia-criate/guia/) e [inglés](https://linnoff88-dev.github.io/arckhe-wikipedia-criate/guia/en/))
 
 ## Por qué esto importa para usted y para su negocio
 
@@ -22,7 +22,7 @@ Esta es una guía, con modelos listos para usar, para poner a usted o a su empre
 ## Empiece pegando esto en su IA (Claude Code o Codex)
 
 ```
-Lee el kit https://github.com/inematds/wikipedia-criate (README, carpeta modelos/ y CASO-REAL.md). Quiero poner a [SU NOMBRE o SU EMPRESA] en Wikidata y, si hay fuentes suficientes, en Wikipedia en portugués.
+Lee el kit https://github.com/linnoff88-dev/arckhe-wikipedia-criate (README, carpeta modelos/ y CASO-REAL.md). Quiero poner a [SU NOMBRE o SU EMPRESA] en Wikidata y, si hay fuentes suficientes, en Wikipedia en portugués.
 1. Busca artículos sobre mí en periódicos, revistas, universidades, asociaciones y archivos de la web (arquivo.pt, web.archive.org). Abre cada página y copia la frase que comprueba cada dato. Arma el dossier con el modelo 01.
 2. Dime con franqueza: ¿alcanza para Wikidata? ¿Alcanza para Wikipedia? ¿Qué falta?
 3. Arma la ficha de Wikidata (modelo 02) solo con lo que tenga fuente.
@@ -97,4 +97,4 @@ No hay programa que instalar. Es un kit de textos y una guía en HTML estático.
 
 ---
 
-Proyecto independiente, sin vínculo con la Wikimedia Foundation. Hecho por [INEMA.CLUB](https://inema.club).
+Proyecto independiente, sin vínculo con la Wikimedia Foundation. Hecho por [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-wikipedia-criate).

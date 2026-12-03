@@ -17,7 +17,7 @@ Tudo abaixo foi feito em uma madrugada, numa sessão do Claude Code com o Nei ao
 
 | Hora (aprox.) | Passo | O que aconteceu |
 |---|---|---|
-| 01:00 | Pergunta | "Quero cadastrar o INEMA e o ecossistema na Wikipédia." Resposta franca: artigo sobre a marca nova seria apagado; o caminho é Wikidata agora e Wikipédia depois, com fontes. |
+| 01:00 | Pergunta | "Quero cadastrar o ARCKHÉ AI e o ecossistema na Wikipédia." Resposta franca: artigo sobre a marca nova seria apagado; o caminho é Wikidata agora e Wikipédia depois, com fontes. |
 | 01:20 | Virada | O Nei lembrou da SISNEMA (fundada em 1990) e das matérias antigas. Mudou o alvo: o artigo é sobre a pessoa, não sobre a marca. |
 | 01:30–03:00 | Dossiê | Pesquisa em jornais e arquivos da web. Achado o perfil "Os irmãos TI" (Baguete, 2009), entrevista no Jornal do Comércio (2011), notas do Baguete (2006–2012), Correio do Povo (2002 e 2018), FAHOR (2025). O Nei mandou mais fontes de outras pesquisas; cada uma foi aberta e conferida antes de entrar. |
 | 03:00 | Ficha | Fichas do Wikidata com cada código conferido na página do site e uma fonte por declaração. "Fotógrafo" saiu da ocupação porque a matéria diz que é hobby. |
@@ -27,7 +27,7 @@ Tudo abaixo foi feito em uma madrugada, numa sessão do Claude Code com o Nei ao
 | 05:00 | Vínculo | Página de usuário no Wikidata com a declaração de conflito de interesse (1º CAPTCHA, resolvido pelo Nei). |
 | 05:18–05:35 | Wikidata | Item SISNEMA (Q142280754) e item Nei Maldaner (Q142280787), 19 declarações, fontes em quase todas, ligação "fundador". Um voluntário do Wikidata já apareceu e traduziu o item para o inglês. |
 | 05:20 | Nova fonte | Homenagem da Confederação Assespro (50 anos), confirmada no navegador. |
-| 05:40 | Site | O site inema.club passou a apontar para o item do Wikidata (`sameAs`). |
+| 05:40 | Site | O site https://linnoff88-dev.github.io/arckhe-wikipedia-criate passou a apontar para o item do Wikidata (`sameAs`). |
 | 05:50 | Rascunho | Artigo em `Usuário:Nei Maldaner/Rascunho`, revisado antes de salvar: frases sem fonte cortadas (local de nascimento, ano da homenagem). |
 | 06:00 | Pedido | Pedido de revisão publicado em "Tire suas dúvidas". Agora quem decide é a comunidade. |
 | 25/11 13:07 | Alerta | Um editor marcou a página de usuário para eliminação rápida (U1); outro desfez dois minutos depois. |

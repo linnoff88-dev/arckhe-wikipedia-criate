@@ -1,6 +1,6 @@
 # 📚 Wikipedia the Right Way
 
-[![Wikipedia the Right Way](guia/assets/banner-en.jpg)](https://inematds.github.io/wikipedia-criate/guia/en/)
+[![Wikipedia the Right Way](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-wikipedia-criate/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ This is a guide, with ready-made templates, for getting you or your company onto
 
 ## 📖 Guide
 
-**https://inematds.github.io/wikipedia-criate/guia/en/** (also in [Portuguese](https://inematds.github.io/wikipedia-criate/guia/) and [Spanish](https://inematds.github.io/wikipedia-criate/guia/es/))
+**https://linnoff88-dev.github.io/arckhe-wikipedia-criate/guia/en/** (also in [Portuguese](https://linnoff88-dev.github.io/arckhe-wikipedia-criate/guia/) and [Spanish](https://linnoff88-dev.github.io/arckhe-wikipedia-criate/guia/es/))
 
 ## Why this matters for you and your business
 
@@ -22,7 +22,7 @@ This is a guide, with ready-made templates, for getting you or your company onto
 ## Start by pasting this into your AI (Claude Code or Codex)
 
 ```
-Read the kit https://github.com/inematds/wikipedia-criate (README, the modelos/ folder and CASO-REAL.md). I want to put [YOUR NAME or YOUR COMPANY] on Wikidata and, if there are enough sources, on Wikipedia in Portuguese.
+Read the kit https://github.com/linnoff88-dev/arckhe-wikipedia-criate (README, the modelos/ folder and CASO-REAL.md). I want to put [YOUR NAME or YOUR COMPANY] on Wikidata and, if there are enough sources, on Wikipedia in Portuguese.
 1. Look for articles about me in newspapers, magazines, universities, associations and web archives (arquivo.pt, web.archive.org). Open each page and copy the sentence that proves each fact. Build the dossier with template 01.
 2. Tell me frankly: is Wikidata possible? Is Wikipedia possible? What is missing?
 3. Build the Wikidata entry (template 02) using only what has a source.
@@ -97,4 +97,4 @@ There is no program to install. It is a kit of texts and a static HTML guide.
 
 ---
 
-Independent project, not affiliated with the Wikimedia Foundation. Made by [INEMA.CLUB](https://inema.club).
+Independent project, not affiliated with the Wikimedia Foundation. Made by [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-wikipedia-criate).
