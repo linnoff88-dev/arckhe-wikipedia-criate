@@ -1,6 +1,6 @@
 # 📚 Wikipedia como debe ser
 
-[![Wikipedia como debe ser](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-wikipedia-criate/guia/es/)
+[![Wikipedia como debe ser](https://linnoff88-dev.github.io/arckhe-wikipedia-criate/guia/)](https://linnoff88-dev.github.io/arckhe-wikipedia-criate/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
