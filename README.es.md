@@ -97,4 +97,4 @@ No hay programa que instalar. Es un kit de textos y una guía en HTML estático.
 
 ---
 
-Proyecto independiente, sin vínculo con la Wikimedia Foundation. Hecho por [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-wikipedia-criate).
+Proyecto independiente, sin vínculo con la Wikimedia Foundation. Hecho por [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-wikipedia-criate/).

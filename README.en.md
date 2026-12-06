@@ -97,4 +97,4 @@ There is no program to install. It is a kit of texts and a static HTML guide.
 
 ---
 
-Independent project, not affiliated with the Wikimedia Foundation. Made by [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-wikipedia-criate).
+Independent project, not affiliated with the Wikimedia Foundation. Made by [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-wikipedia-criate/).
